@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ElevateMedia — AI social media for small businesses</title>
+  <meta name="description" content="ElevateMedia — affordable AI-powered social media content for small-town businesses. Posts, Reels, captions, and monthly strategy — handled remotely." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#6ee7b7; --muted:#98a2b3; --glass: rgba(255,255,255,0.04);
+      --maxw:1100px; --radius:12px; --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:var(--sans); background: linear-gradient(180deg,#071226 0%, #071022 100%); color:#e6eef6;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    a{color:var(--accent); text-decoration:none}
+    .container{max-width:var(--maxw); margin:0 auto; padding:28px}
+    header{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#0ea5a4,var(--accent));
+      display:flex;align-items:center;justify-content:center;font-weight:700;color:#042025
+    }
+    nav{display:flex; gap:14px; align-items:center}
+    nav a{font-weight:600; color:#cfeaf3; font-size:15px}
+    .cta{background:var(--accent); color:#042025; padding:10px 14px; border-radius:10px; font-weight:700}
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:28px; align-items:center; padding:40px 0}
+    .eyebrow{color:var(--accent); font-weight:700; font-size:13px; letter-spacing:0.6px}
+    h1{font-size:34px; margin:12px 0 8px}
+    p.lead{color:var(--muted); margin:0 0 18px; font-size:15px}
+    .hero-cta{display:flex; gap:12px; align-items:center}
+    .phone-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:18px; padding:18px; box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .mini-post{background:var(--glass); padding:12px;border-radius:10px;color:#dff3ea}
+    /* Services */
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px; border-radius:12px; box-shadow:0 6px 24px rgba(2,6,23,0.5)}
+    .card h4{margin:0 0 8px}
+    .muted{color:var(--muted); font-size:14px}
+    /* Pricing */
+    .pricing{display:flex; gap:16px; margin-top:18px; align-items:stretch}
+    .price-card{flex:1; padding:18px; border-radius:12px; border:1px solid rgba(255,255,255,0.04)}
+    .price{font-size:22px; font-weight:800; color:var(--accent)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#0ea5a4;color:#042025;font-weight:700;margin-top:12px}
+    /* Portfolio */
+    .portfolio-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+    .portfolio-item{height:160px; border-radius:10px; background-size:cover; background-position:center; position:relative; overflow:hidden}
+    .portfolio-tag{position:absolute; left:12px; bottom:12px; padding:6px 10px;background:rgba(2,6,23,0.6); color:#dff3ea; border-radius:8px; font-weight:700; font-size:12px}
+    /* About / Contact */
+    .two-col{display:grid; grid-template-columns:1fr 420px; gap:20px; align-items:start}
+    form{display:grid; gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit}
+    textarea{min-height:120px}
+    footer{border-top:1px solid rgba(255,255,255,0.03); padding:24px 0; margin-top:28px; color:var(--muted)}
+    /* small screens */
+    @media (max-width:900px){
+      .hero, .two-col{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .portfolio-grid{grid-template-columns:1fr 1fr}
+      nav{display:none}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+      .portfolio-grid{grid-template-columns:1fr}
+      h1{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">EM</div>
+        <div>
+          <div style="font-weight:800">ElevateMedia</div>
+          <div style="font-size:12px;color:var(--muted)">AI social media for small businesses</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <a class="cta" href="#contact">Get a Free Sample</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">Small-town? Big content.</div>
+        <h1>AI-powered social media that grows local businesses — without in-person meetings.</h1>
+        <p class="lead">I create on-brand posts, captions, and short videos for local restaurants and salons, so you can focus on customers. Remote, affordable, and fast. </p>
+
+        <div class="hero-cta">
+          <a class="cta" href="#contact">Get your free 3-post sample</a>
+          <a href="#pricing" style="color:#cfeaf3;font-weight:700">See Pricing</a>
+        </div>
+
+        <div style="margin-top:18px; color:var(--muted); font-size:14px">Typical results in month 1: consistent posting, more local visibility, and content clients can actually reuse.</div>
+      </div>
+
+      <div>
+        <div class="phone-card">
+          <div class="mini-post" style="margin-bottom:10px">
+            <strong>Sample Post — The Bean Spot</strong>
+            <div class="muted" style="margin-top:6px">Caption: "Morning special: show this post for $1 off any drip coffee ☕️ #smalltown #coffeelove"</div>
+          </div>
+
+          <div class="mini-post">
+            <strong>Sample Reel</strong>
+            <div class="muted" style="margin-top:6px">15s video: behind-the-scenes espresso shot + on-screen pricing. Text overlay: "Open 7–2 | Order ahead"</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <h2 style="margin-top:6px">What I do</h2>
+      <p class="muted">AI-assisted creation + human polish — made for small businesses in small towns.</p>
+
+      <div class="grid" style="margin-top:12px">
+        <div class="card">
+          <h4>Post Packs</h4>
+          <div class="muted">12–20 tailored image posts per month. Captions, hashtags, and post timing included.</div>
+        </div>
+        <div class="card">
+          <h4>Short-form Video</h4>
+          <div class="muted">Reels and TikToks: script, edit, captions, and subtitles. Perfect for promotions and daily highlights.</div>
+        </div>
+        <div class="card">
+          <h4>Monthly Strategy</h4>
+          <div class="muted">Content calendar, local hashtags, and ideas to keep your community engaged.</div>
+        </div>
+
+        <div class="card">
+          <h4>Templates & Brand Kit</h4>
+          <div class="muted">Canva templates you keep: consistent look without extra cost each month.</div>
+        </div>
+        <div class="card">
+          <h4>Analytics Snapshot</h4>
+          <div class="muted">Short monthly report with performance highlights and one optimization suggestion.</div>
+        </div>
+        <div class="card">
+          <h4>Account Setup</h4>
+          <div class="muted">Page optimization, bios, highlight covers, and first-week scheduling.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" style="margin-top:26px">
+      <h2>Simple pricing</h2>
+      <p class="muted">Start low, scale up. No long contracts — pay month-to-month.</p>
+
+      <div class="pricing" style="margin-top:14px">
+        <div class="price-card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">Starter</div>
+              <div class="muted">Best for local shops, cafes, and salons </div>
+            </div>
+            <div class="price">$150 / mo</div>
+          </div>
+          <ul style="margin-top:12px;color:var(--muted)">
+            <li>12 image posts / month</li>
+            <li>Captions & hashtags</li>
+            <li>1 revision</li>
+          </ul>
+          <a class="btn" href="#contact">Start Starter</a>
+        </div>
+
+        <div class="price-card" style="border:1px solid rgba(110,231,183,0.15); background:linear-gradient(180deg, rgba(110,231,183,0.02), transparent)">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">Growth</div>
+              <div class="muted">Add video and scheduling</div>
+            </div>
+            <div class="price">$350 / mo</div>
+          </div>
+          <ul style="margin-top:12px;color:var(--muted)">
+            <li>16–20 posts + 4–6 short videos</li>
+            <li>Canva templates</li>
+            <li>Monthly analytics</li>
+          </ul>
+          <a class="btn" href="#contact">Start Growth</a>
+        </div>
+
+        <div class="price-card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">Premium</div>
+              <div class="muted">Full management</div>
+            </div>
+            <div class="price">$650 / mo</div>
+          </div>
+          <ul style="margin-top:12px;color:var(--muted)">
+            <li>Daily posting & account management</li>
+            <li>Priority edits & strategy call</li>
+            <li>Comment replies (optional)</li>
+          </ul>
+          <a class="btn" href="#contact">Start Premium</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" style="margin-top:28px">
+      <h2>Portfolio — sample work</h2>
+      <p class="muted">These are examples built with AI + my editing. Swap in client images when you get them.</p>
+
+          <div class="portfolio-tag">Cafe — Promo</div>
+        </div>
+        <div class="portfolio-item" style="background-image:url('https://picsum.photos/seed/salon/800/600')">
+          <div class="portfolio-tag">Salon — Post</div>
+        </div>
+        <div class="portfolio-item" style="background-image:url('https://picsum.photos/seed/retail/800/600')">
+          <div class="portfolio-tag">Restaurant — Reel</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & CONTACT -->
+    <section style="margin-top:28px" id="about">
+      <div class="two-col">
+        <div>
+          <h2>About Collin</h2>
+          <p class="muted">I'm a teenager from a small town. I use AI tools plus hands-on editing to craft content businesses actually post. I don't do in-person meetings — everything is remote, fast, and affordable. I work most afternoons/evenings, so I’m reliable and responsive.</p>
+
+          <h3 style="margin-top:18px">Why choose me?</h3>
+          <ul style="color:var(--muted)">
+            <li>Local-first — I know what works in small towns</li>
+            <li>Affordable pricing for small businesses</li>
+            <li>Quick delivery and easy communication (DMs / email / audio)</li>
+            <li>AI-powered ideas with a human touch</li>
+          </ul>
+
+          <h3 style="margin-top:18px">FAQs</h3>
+          <div style="color:var(--muted)">
+            <strong>Do you meet in person?</strong><br/>Nope — everything is remote. I prefer DMs, email, or quick audio notes.<br/><br/>
+            <strong>Do you require a contract?</strong><br/>No long contracts. Month-to-month billing with a 30-day cancellation policy.<br/><br/>
+            <strong>How fast will I see posts?</strong><br/>After approval, posts are scheduled within 3–5 business days.
+          </div>
+        </div>
+
+        <div id="contact">
+          <h2>Get a free 3-post sample</h2>
+          <p class="muted">Fill this out and I’ll send a short sample tailored to your business (no cost, no pressure).</p>
+
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <input type="text" id="name" placeholder="Your name / business name" required/>
+            <input type="email" id="email" placeholder="Email (best for files)" required/>
+            <input type="text" id="platform" placeholder="Main platform (Instagram / Facebook / TikTok)" />
+            <textarea id="notes" placeholder="Tell me about your business & one thing you'd like promoted"></textarea>
+            <label style="font-size:13px;color:var(--muted)"><input type="checkbox" id="agree" required/> I agree to be contacted about this request</label>
+            <button class="btn" type="submit">Send sample request</button>
+            <div id="formMsg" style="color:var(--muted); font-size:14px; margin-top:8px"></div>
+          </form>
+
+          <div style="margin-top:14px; color:var(--muted); font-size:13px">
+            Or email directly: <a href="mailto:YOUR_EMAIL@EXAMPLE.COM">ElevateMediaRN@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <div style="font-weight:800">ElevateMedia</div>
+          <div class="muted" style="margin-top:6px">AI social media for small businesses</div>
+        </div>
+
+        <div style="text-align:right">
+          <div class="muted">Based in a small town — remote service</div>
+          <div style="font-size:13px;margin-top:6px;color:var(--muted)">© <span id="year"></span> ElevateMedia — All rights reserved</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // small scripts: year + contact mailto fallback
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function submitForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const platform = document.getElementById('platform').value.trim() || 'Any';
+      const notes = document.getElementById('notes').value.trim() || 'No details provided';
+      if(!name || !email){ return; }
+      const subject = encodeURIComponent('Free sample request from ' + name);
+      const body = encodeURIComponent(
+        `Name/Business: ${name}\nEmail: ${email}\nPlatform: ${platform}\nNotes: ${notes}\n\nSent from LocalLift Social website.`
+      );
+      // Try opening mail client
+      window.location.href = `mailto:YOUR_EMAIL@EXAMPLE.COM?subject=${subject}&body=${body}`;
+      // show message to user
+      const msg = document.getElementById('formMsg');
+      msg.textContent = 'Opening your mail app to send the request — or you can email directly to ElevateMediaRN@gmail.com';
+    }
+  </script>
+</body>
+</html>
